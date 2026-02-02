@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novo Pet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="carregarTutores()">
+    <div class="container">
+        <h2>Cadastro Pet</h2>
+        <input id="nomePet" placeholder="Nome do Pet">
+        <select id="especie">
+            <option>Cachorro</option>
+            <option>Gato</option>
+            <option>Ave</option>
+            <option>Outro</option>
+        </select>
+        <select id="tutorSelect">
+            <option value="">Selecione o Tutor</option>
+        </select>
+        <button class="btn success" onclick="cadastrarPet()">Salvar</button>
+        <a class="btn gray" href="index.html">Voltar</a>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

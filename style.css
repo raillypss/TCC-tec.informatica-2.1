@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    box-sizing: border-box;
+    transition: all 0.2s ease;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #2c3e50, #4ca1af);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+h1, h2, h3 {
+    text-align: center;
+    color: #2c3e50;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+/* LISTA DE BOTÕES (DASHBOARD E FORMULÁRIOS) */
+.grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px !important; /* Força o espaço entre itens da grid */
+}
+
+/* ESTILO DOS BOTÕES - ADICIONADO MARGEM PARA GARANTIR ESPAÇO */
+.btn {
+    width: 100%;
+    padding: 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    display: block;
+    font-weight: 600;
+    border: none;
+    font-size: 16px;
+    margin-bottom: 15px; /* ISSO GARANTE QUE NUNCA FIQUEM COLADOS */
+}
+
+/* Remove a margem do último botão para não sobrar espaço no fundo */
+.btn:last-child {
+    margin-bottom: 0;
+}
+
+.success { background: #10b981; color: white; }
+.danger { background: #ef4444; color: white; }
+.gray { background: #64748b; color: white; }
+
+.btn:hover {
+    filter: brightness(0.9);
+    transform: scale(1.01);
+}
+
+/* INPUTS E SELECTS */
+input, select {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: 2px solid #edf2f7;
+    margin-bottom: 15px;
+    font-size: 16px;
+    background: #fdfdfd;
+}
+
+/* CARTÕES DE RELATÓRIO E GERENCIAR */
+.card.unificado {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 25px; /* Espaço entre os tutores */
+    border-left: 6px solid #10b981;
+}
+
+#listaUnificada .card.unificado {
+    border-left-color: #ef4444;
+}
+
+.header-linha {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.detalhe-pet {
+    background: #f8fafc;
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 15px; /* Espaço acima do pet */
+    border: 1px solid #e2e8f0;
+}
+
+.historico-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+/* BOTÕES PEQUENOS DENTRO DOS CARDS */
+.btn.small {
+    width: auto;
+    padding: 8px 15px;
+    font-size: 12px;
+    margin-bottom: 0; /* No card não precisa da margem grande */
+}
+
+.btn.tiny {
+    width: auto;
+    padding: 3px 8px;
+    font-size: 11px;
+    margin-bottom: 0;
+    display: inline-block;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+    .historico-grid {
+        grid-template-columns: 1fr;
+    }
+}
